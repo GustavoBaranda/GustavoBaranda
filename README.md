@@ -121,7 +121,7 @@ Personal web portfolio built with **Next.js 16 (App Router)**, **React 19**, **T
 </p>
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#273](https://github.com/GustavoBaranda/chatflow-agent/issues/273) in [GustavoBaranda/chatflow-agent](https://github.com/GustavoBaranda/chatflow-agent)
+1. 🎉 Merged PR [#68](https://github.com/GustavoBaranda/chatflow-agent-web/pull/68) in [GustavoBaranda/chatflow-agent-web](https://github.com/GustavoBaranda/chatflow-agent-web)
 <!--END_SECTION:activity-->
 
 
